@@ -32,3 +32,5 @@
     </td>
   </tr>
 </table>
+
+[MITNC-1.0](LICENSE) applies to my original work. Third-party artwork and data in the generated cards retain their own terms.
